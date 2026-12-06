@@ -7,6 +7,10 @@
 <a href="https://floodsense-pk.streamlit.app/">
   <img src="https://img.shields.io/badge/Live_Demo-floodsense--pk.streamlit.app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo on Streamlit Cloud"/>
 </a>
+&nbsp;
+<a href="https://youtu.be/GrW7rt31Tbg">
+  <img src="https://img.shields.io/badge/Video_Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the video demo on YouTube"/>
+</a>
 
 <br/><br/>
 
@@ -50,6 +54,16 @@ flowchart TB
     D --> G[Gemini or Groq Tactical Report]
     F --> G
 ```
+
+### Video Demo
+
+<p align="center">
+  <a href="https://youtu.be/GrW7rt31Tbg">
+    <img src="https://img.youtube.com/vi/GrW7rt31Tbg/maxresdefault.jpg" alt="FloodSense-PK video demo on YouTube" width="920" />
+  </a>
+</p>
+
+<p align="center"><em>Click the thumbnail to watch the full walkthrough on YouTube.</em></p>
 
 ### Web App (Streamlit)
 
